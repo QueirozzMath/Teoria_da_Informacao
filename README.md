@@ -4,7 +4,7 @@ Site didático em português, com 16 aulas, experimentos no navegador, deduçõe
 
 ## Site
 
-[Abrir o Laboratório Visual](https://teoria-informacao-laboratorio.telus-digita-3218.chatgpt.site)
+[Abrir o Laboratório Visual](https://queirozzmath.github.io/Teoria_da_Informacao/)
 
 ## Executar
 
