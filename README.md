@@ -2,6 +2,10 @@
 
 Site didático em português, com 16 aulas, experimentos no navegador, deduções e exercícios resolvidos. A abertura explora a curva de surpresa da referência enviada; as aulas cobrem entropia, informação mútua, KL, códigos, AEP, memória, canais, quantização e compressão preditiva.
 
+## Site
+
+[Abrir o Laboratório Visual](https://teoria-informacao-laboratorio.telus-digita-3218.chatgpt.site)
+
 ## Executar
 
 Requer Node.js 18 ou superior. Sem dependências externas.
@@ -26,7 +30,7 @@ O guia de docentes está em `site/docentes.html`. O modo apresentação amplia a
 
 ## Origem e atribuição
 
-Base: seção de teoria da informação de **Explicações Visuais — Cópia**, derivada do projeto **Explicações Visuais**, de **Renato Vicente**,, versão `354d362f0661f4d09b5b49ee1a7d73d68501cb88` de 09/12/2026. Apenas essa área foi selecionada. A licença recebida com a base é preservada em `LICENSE` (CC BY-NC-ND 4.0); atribuições existentes nas aulas foram mantidas. Conteúdo adicional, interface e experimentos foram preparados para Matheus Ramos de Oliveira Queiroz, a partir das notas fornecidas e das referências indicadas no site. Não há afiliação com os autores das referências.
+Base: seção de teoria da informação de **Explicações Visuais — Cópia**, derivada do projeto **Explicações Visuais**, de **Renato Vicente**, versão `354d362f0661f4d09b5b49ee1a7d73d68501cb88` de 09/12/2026. Apenas essa área foi selecionada. A licença recebida com a base é preservada em `LICENSE` (CC BY-NC-ND 4.0); atribuições existentes nas aulas foram mantidas. Conteúdo adicional, interface e experimentos foram preparados para Matheus Ramos de Oliveira Queiroz, a partir das notas fornecidas e das referências indicadas no site. Não há afiliação com os autores das referências.
 
 ## Referências adicionais
 
