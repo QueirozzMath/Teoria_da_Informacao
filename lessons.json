@@ -1,0 +1,82 @@
+[
+  [
+    "perguntas-e-bits",
+    "Perguntas binárias",
+    "Descubra um segredo dividindo possibilidades."
+  ],
+  [
+    "entropia",
+    "Entropia",
+    "Da surpresa de um resultado à incerteza média."
+  ],
+  [
+    "informacao-mutua",
+    "Informação mútua",
+    "Quanto uma variável revela sobre outra?"
+  ],
+  [
+    "divergencia-e-modelos",
+    "Modelos e divergência",
+    "O preço de prever com a distribuição errada."
+  ],
+  [
+    "processamento-de-dados",
+    "Processamento de dados",
+    "O que uma transformação pode preservar?"
+  ],
+  [
+    "codigos-e-huffman",
+    "Códigos e Huffman",
+    "Construa um código, fusão por fusão."
+  ],
+  [
+    "codificacao-aritmetica",
+    "Codificação aritmética",
+    "Uma mensagem inteira dentro de um intervalo."
+  ],
+  [
+    "aep",
+    "Sequências típicas · AEP",
+    "Por que quase toda a massa cabe em poucas mensagens?"
+  ],
+  [
+    "memoria",
+    "Fontes com memória",
+    "Mesmas frequências, previsões muito diferentes."
+  ],
+  [
+    "kelly",
+    "Informação e crescimento",
+    "Uma ponte entre logaritmos, decisões e informação."
+  ],
+  [
+    "canais",
+    "Canais e capacidade",
+    "Transmita bits, observe erros e compare limites."
+  ],
+  [
+    "hamming",
+    "Correção de erros · Hamming",
+    "Encontre um erro com três perguntas de paridade."
+  ],
+  [
+    "informacao-continua",
+    "Informação contínua",
+    "Densidade, resolução e entropia diferencial."
+  ],
+  [
+    "canal-gaussiano",
+    "Canal gaussiano",
+    "Explore sinal, ruído, banda e capacidade."
+  ],
+  [
+    "informacao-e-estatistica",
+    "Informação e estatística",
+    "Da divergência aos testes de hipóteses."
+  ],
+  [
+    "laboratorio-de-compressao",
+    "Previsão e compressão",
+    "Conecte probabilidades, loss e tamanho ideal."
+  ]
+]
